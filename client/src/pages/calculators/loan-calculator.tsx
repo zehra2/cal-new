@@ -14,12 +14,19 @@ export default function LoanCalculator() {
 
   const calculate = () => {
     const principal = parseFloat(loanAmount);
-    const monthlyRate = parseFloat(interestRate) / 100 / 12;
+    const annualRate = parseFloat(interestRate);
+    const monthlyRate = annualRate / 100 / 12;
     const numberOfPayments = parseInt(loanTerm) * 12;
 
-    const monthlyPayment =
-      (principal * monthlyRate * Math.pow(1 + monthlyRate, numberOfPayments)) /
-      (Math.pow(1 + monthlyRate, numberOfPayments) - 1);
+    let monthlyPayment: number;
+    
+    if (annualRate === 0) {
+      monthlyPayment = principal / numberOfPayments;
+    } else {
+      monthlyPayment =
+        (principal * monthlyRate * Math.pow(1 + monthlyRate, numberOfPayments)) /
+        (Math.pow(1 + monthlyRate, numberOfPayments) - 1);
+    }
 
     const totalPayment = monthlyPayment * numberOfPayments;
     const totalInterest = totalPayment - principal;
