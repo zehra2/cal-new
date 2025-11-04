@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { CalculatorLayout } from "@/components/calculator-layout";
-import { SquareRoot } from "lucide-react";
+import { Calculator } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -42,7 +42,7 @@ export default function RacineCarreeCalculator() {
     <CalculatorLayout
       title="Racine Carrée Calculator"
       description="Calculate square roots (racine carrée) with precision for mathematical and scientific applications."
-      icon={SquareRoot}
+      icon={Calculator}
     >
       <div className="grid gap-6 md:grid-cols-2">
         <Card>

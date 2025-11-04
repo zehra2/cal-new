@@ -31,7 +31,6 @@ import {
   Globe,
   MapPin,
   Banknote,
-  SquareRoot,
 } from "lucide-react";
 
 export interface CalculatorInfo {
@@ -280,7 +279,7 @@ export const calculators: CalculatorInfo[] = [
     id: "racine-carree",
     name: "Racine Carree Calculator",
     description: "Calculate square roots (racine carrée) with precision for mathematical and scientific applications.",
-    icon: SquareRoot,
+    icon: Calculator,
     path: "/calculator/racine-carree",
     category: "Math",
   },
