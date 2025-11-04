@@ -22,6 +22,23 @@ import DateCalculator from "@/pages/calculators/date-calculator";
 import AgeCalculator from "@/pages/calculators/age-calculator";
 import GPACalculator from "@/pages/calculators/gpa-calculator";
 import RandomGenerator from "@/pages/calculators/random-generator";
+import CapRateCalculator from "@/pages/calculators/cap-rate-calculator";
+import InterestOnlyLoanCalculator from "@/pages/calculators/interest-only-loan-calculator";
+import SBALoanCalculator from "@/pages/calculators/sba-loan-calculator";
+import TimeAndHalfCalculator from "@/pages/calculators/time-and-half-calculator";
+import OhioPaycheckCalculator from "@/pages/calculators/ohio-paycheck-calculator";
+import DaveRamseyRetirementCalculator from "@/pages/calculators/dave-ramsey-retirement-calculator";
+import APLangScoreCalculator from "@/pages/calculators/ap-lang-score-calculator";
+import BoardFeetCalculator from "@/pages/calculators/board-feet-calculator";
+import FreightClassCalculator from "@/pages/calculators/freight-class-calculator";
+import ASQCalculator from "@/pages/calculators/asq-calculator";
+import CorrectedCalciumCalculator from "@/pages/calculators/corrected-calcium-calculator";
+import FFMICalculator from "@/pages/calculators/ffmi-calculator";
+import DifferentialEquationCalculator from "@/pages/calculators/differential-equation-calculator";
+import RacineCarreeCalculator from "@/pages/calculators/racine-carree-calculator";
+import GrowGardenCalculator from "@/pages/calculators/grow-garden-calculator";
+import SaturnReturnCalculator from "@/pages/calculators/saturn-return-calculator";
+import RandomCountryGenerator from "@/pages/calculators/random-country-generator";
 
 function Router() {
   return (
@@ -43,6 +60,23 @@ function Router() {
       <Route path="/calculator/age" component={AgeCalculator} />
       <Route path="/calculator/gpa" component={GPACalculator} />
       <Route path="/calculator/random" component={RandomGenerator} />
+      <Route path="/calculator/cap-rate" component={CapRateCalculator} />
+      <Route path="/calculator/interest-only-loan" component={InterestOnlyLoanCalculator} />
+      <Route path="/calculator/sba-loan" component={SBALoanCalculator} />
+      <Route path="/calculator/time-and-half" component={TimeAndHalfCalculator} />
+      <Route path="/calculator/ohio-paycheck" component={OhioPaycheckCalculator} />
+      <Route path="/calculator/dave-ramsey-retirement" component={DaveRamseyRetirementCalculator} />
+      <Route path="/calculator/ap-lang-score" component={APLangScoreCalculator} />
+      <Route path="/calculator/board-feet" component={BoardFeetCalculator} />
+      <Route path="/calculator/freight-class" component={FreightClassCalculator} />
+      <Route path="/calculator/asq" component={ASQCalculator} />
+      <Route path="/calculator/corrected-calcium" component={CorrectedCalciumCalculator} />
+      <Route path="/calculator/ffmi" component={FFMICalculator} />
+      <Route path="/calculator/differential-equation" component={DifferentialEquationCalculator} />
+      <Route path="/calculator/racine-carree" component={RacineCarreeCalculator} />
+      <Route path="/calculator/grow-garden" component={GrowGardenCalculator} />
+      <Route path="/calculator/saturn-return" component={SaturnReturnCalculator} />
+      <Route path="/calculator/random-country" component={RandomCountryGenerator} />
       <Route component={NotFound} />
     </Switch>
   );
