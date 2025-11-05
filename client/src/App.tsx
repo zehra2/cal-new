@@ -39,6 +39,17 @@ import RacineCarreeCalculator from "@/pages/calculators/racine-carree-calculator
 import GrowGardenCalculator from "@/pages/calculators/grow-garden-calculator";
 import SaturnReturnCalculator from "@/pages/calculators/saturn-return-calculator";
 import RandomCountryGenerator from "@/pages/calculators/random-country-generator";
+import PalworldBreedingCalculator from "@/pages/calculators/palworld-breeding-calculator";
+import CubicYardCalculator from "@/pages/calculators/cubic-yard-calculator";
+import CDInterestCalculator from "@/pages/calculators/cd-interest-calculator";
+import FreelanceRateCalculator from "@/pages/calculators/freelance-rate-calculator";
+import StairCalculator from "@/pages/calculators/stair-calculator";
+import TerminusCalculator from "@/pages/calculators/terminus-calculator";
+import VoltageDropCalculator from "@/pages/calculators/voltage-drop-calculator";
+import AsphaltCalculator from "@/pages/calculators/asphalt-calculator";
+import HomeAdditionCostCalculator from "@/pages/calculators/home-addition-cost-calculator";
+import DaveRamseyInvestmentCalculator from "@/pages/calculators/dave-ramsey-investment-calculator";
+import MarkupCalculator from "@/pages/calculators/markup-calculator";
 
 function Router() {
   return (
@@ -77,6 +88,17 @@ function Router() {
       <Route path="/calculator/grow-garden" component={GrowGardenCalculator} />
       <Route path="/calculator/saturn-return" component={SaturnReturnCalculator} />
       <Route path="/calculator/random-country" component={RandomCountryGenerator} />
+      <Route path="/calculator/palworld-breeding" component={PalworldBreedingCalculator} />
+      <Route path="/calculator/cubic-yard" component={CubicYardCalculator} />
+      <Route path="/calculator/cd-interest" component={CDInterestCalculator} />
+      <Route path="/calculator/freelance-rate" component={FreelanceRateCalculator} />
+      <Route path="/calculator/stair" component={StairCalculator} />
+      <Route path="/calculator/terminus" component={TerminusCalculator} />
+      <Route path="/calculator/voltage-drop" component={VoltageDropCalculator} />
+      <Route path="/calculator/asphalt" component={AsphaltCalculator} />
+      <Route path="/calculator/home-addition-cost" component={HomeAdditionCostCalculator} />
+      <Route path="/calculator/dave-ramsey-investment" component={DaveRamseyInvestmentCalculator} />
+      <Route path="/calculator/markup" component={MarkupCalculator} />
       <Route component={NotFound} />
     </Switch>
   );

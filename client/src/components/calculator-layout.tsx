@@ -1,4 +1,5 @@
 import { Header } from "./header";
+import { SEO } from "./seo";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { LucideIcon } from "lucide-react";
 
@@ -7,11 +8,13 @@ interface CalculatorLayoutProps {
   description: string;
   icon: LucideIcon;
   children: React.ReactNode;
+  keywords?: string;
 }
 
-export function CalculatorLayout({ title, description, icon: Icon, children }: CalculatorLayoutProps) {
+export function CalculatorLayout({ title, description, icon: Icon, children, keywords }: CalculatorLayoutProps) {
   return (
     <div className="min-h-screen bg-background">
+      <SEO title={title} description={description} keywords={keywords} />
       <Header />
       <div className="container mx-auto px-4 py-8 max-w-4xl">
         <div className="mb-8">

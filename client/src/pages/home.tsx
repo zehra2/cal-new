@@ -1,9 +1,11 @@
 import { useState, useMemo } from "react";
 import { Header } from "@/components/header";
+import { SEO } from "@/components/seo";
 import { CalculatorCard } from "@/components/calculator-card";
 import { calculators, categories } from "@/lib/calculators";
 import { Card, CardContent } from "@/components/ui/card";
 import { Calculator } from "lucide-react";
+import { SimpleCalculatorWidget } from "@/components/simple-calculator-widget";
 
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -33,24 +35,34 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO 
+        title="Free Online Calculators - Financial, Health, Math & More"
+        description="Access 40+ free professional calculators for financial planning, health tracking, construction projects, and mathematical calculations. Fast, accurate, and easy to use."
+        keywords="calculator, online calculator, financial calculator, mortgage calculator, loan calculator, health calculator, BMI calculator, construction calculator, math calculator"
+      />
       <Header onSearch={setSearchQuery} showSearch={true} />
       
       <div className="relative overflow-hidden bg-gradient-to-br from-primary/10 via-background to-background">
         <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
         <div className="container mx-auto px-4 py-16 md:py-24 relative">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <div className="flex justify-center">
-              <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center mb-4">
-                <Calculator className="h-8 w-8 text-primary" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <div className="flex lg:justify-start justify-center">
+                <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center">
+                  <Calculator className="h-8 w-8 text-primary" />
+                </div>
               </div>
+              <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-center lg:text-left">
+                Free Online Calculators
+              </h1>
+              <p className="text-lg md:text-xl text-muted-foreground text-center lg:text-left">
+                Access 40+ professional calculators for financial planning, health tracking, 
+                construction, and mathematical calculations. Fast, accurate, and completely free.
+              </p>
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Free Online Calculators
-            </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-              Access 15+ professional calculators for financial planning, health tracking, 
-              and mathematical calculations. Fast, accurate, and completely free.
-            </p>
+            <div className="flex justify-center lg:justify-end">
+              <SimpleCalculatorWidget />
+            </div>
           </div>
         </div>
       </div>
